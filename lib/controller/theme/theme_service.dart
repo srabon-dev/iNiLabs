@@ -1,6 +1,6 @@
 import 'package:inilabs/app_export.dart';
 
-class ThemeService {
+class ThemeService extends GetxService{
   final _box = GetStorage();
   final _key = AppConstant.themeKey;
 
